@@ -64,5 +64,6 @@ tlmgr install scheme-full
 ```
 
 3. First time start
+
 Visit the /launchpad page to set up your first admin user.
 
