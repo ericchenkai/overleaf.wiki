@@ -27,7 +27,6 @@ services:
         environment:
 
             PATH: /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/2020/bin/x86_64-linux/
-## 2. use local folders as volumes
 
             SHARELATEX_APP_NAME: Overleaf Community Edition
 
