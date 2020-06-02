@@ -42,7 +42,8 @@ REF: https://www.tug.org/texlive/upgrade.html
 
 ```
 cd /usr/local/texlive
-# Low effort to re-create container, rename folder 2019 to 2020 to save space
+
+# It is to re-create a container, so I choose to rename folder 2019 to 2020 to save space
 mv 2019 2020
 
 echo $PATH
@@ -52,7 +53,7 @@ cd 2020
 wget http://mirror.ctan.org/systems/texlive/tlnet/update-tlmgr-latest.sh
 
 tlmgr update --self --all
-# takes about 15 minutes
+# took me about 15 minutes
 
 # Remake the lualatex/fontspec cache
 luaotfload-tool -fu
