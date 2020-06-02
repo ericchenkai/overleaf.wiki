@@ -36,7 +36,10 @@ docker exec -it sharelatex bash
 ```
 
 **ALL THE FOLLOWING OPERATIONS ARE IN CONTAINER**
+
+
 REF: https://www.tug.org/texlive/upgrade.html
+
 ```
 cd /usr/local/texlive
 # Low effort to re-create container, rename folder 2019 to 2020 to save space
