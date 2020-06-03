@@ -67,4 +67,8 @@ tlmgr install scheme-full
 3. First time start
 
 Visit the /launchpad page to set up your first admin user.
+`http://<IP|hostname>:<port>/launchpad`
+
+4. Use of CJK
+Refer to: https://github.com/sjtug/SJTUThesis/wiki/%E5%9C%A8%E7%BA%BF%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E 
 
